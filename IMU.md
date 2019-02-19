@@ -10,7 +10,7 @@ serial_node.py in rosserial_python
 ## Details
 Parses imu data from arduino and serials to terminal screen. Below is how subscriber formats published information
  
-    `dataLines = data.data.split()
+    dataLines = data.data.split()
 
     line = []
 
@@ -18,4 +18,4 @@ Parses imu data from arduino and serials to terminal screen. Below is how subscr
 
         if ":" in dataLines[i]: dataLines[i] = dataLines[i][0]
 
-    print(dataLines)`
+    print(dataLines)
