@@ -1,0 +1,16 @@
+# IMU For DuneBuggy 
+
+## To run 
+run `roslaunch imu_atlas.launch`
+
+## Subscriber 
+subscriber.py 
+## Publisher
+serial_node.py in rosserial_python
+## Details
+Parses imu data from arduino and serials to terminal screen. Below is how subscriber formats published information
+ `dataLines = data.data.split()
+ line = []
+ for i in range(len(dataLines)):
+     if ":" in dataLines[i]: dataLines[i] = dataLines[i][0]
+ print(dataLines)`
