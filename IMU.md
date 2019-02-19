@@ -10,12 +10,12 @@ serial_node.py in rosserial_python
 ## Details
 Parses imu data from arduino and serials to terminal screen. Below is how subscriber formats published information
  
-`dataLines = data.data.split()
+    `dataLines = data.data.split()
 
-line = []
+    line = []
 
-for i in range(len(dataLines)):
+    for i in range(len(dataLines)):
 
-    if ":" in dataLines[i]: dataLines[i] = dataLines[i][0]
+        if ":" in dataLines[i]: dataLines[i] = dataLines[i][0]
 
-print(dataLines)`
+    print(dataLines)`
