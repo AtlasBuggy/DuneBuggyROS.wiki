@@ -21,4 +21,5 @@ Parses imu data from arduino and serials to terminal screen. Below is how subscr
     print(dataLines)
 
 ## Example
-![](file:///Users/dylanc_home/Desktop/imuOutput.png)
+For instance, per line would print to console:
+['X', '158.5625','Y','5.8125','Z','25.9375']
