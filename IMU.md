@@ -19,3 +19,6 @@ Parses imu data from arduino and serials to terminal screen. Below is how subscr
         if ":" in dataLines[i]: dataLines[i] = dataLines[i][0]
 
     print(dataLines)
+
+## Example
+![](file:///Users/dylanc_home/Desktop/imuOutput.png)
