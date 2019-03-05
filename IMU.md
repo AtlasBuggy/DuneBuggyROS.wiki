@@ -22,4 +22,5 @@ Parses imu data from arduino and serials to terminal screen. Below is how subscr
 
 ## Example
 For instance, per line would print to console:
-['X', '158.5625','Y','5.8125','Z','25.9375']
+
+`['X', '158.5625','Y','5.8125','Z','25.9375']`
