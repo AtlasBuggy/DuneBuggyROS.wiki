@@ -4,9 +4,9 @@
 run `roslaunch imu_atlas.launch`
 
 ## Subscriber 
-subscriber.py 
+subscriber.py subscribes to serial_node.py (named under topic imu)
 ## Publisher
-serial_node.py in rosserial_python
+serial_node.py in rosserial_python - publishes to subscriber.py
 ## Details
 Parses imu data from arduino and serials to terminal screen. Below is how subscriber formats published information
  
